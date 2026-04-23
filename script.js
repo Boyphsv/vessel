@@ -1,6 +1,6 @@
 // CONSTANTS 
-const FOCUS_TIME = 5   // 1500 seconds
-const BREAK_TIME = 5  // 300 seconds
+const FOCUS_TIME = 60 * 25   // 1500 seconds
+const BREAK_TIME = 60 * 5  // 300 seconds
 const TOTAL_SESSIONS = 4
 
 // STATE 
