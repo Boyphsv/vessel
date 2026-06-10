@@ -2,7 +2,7 @@
 
 **v0.1 — Focus foundation**
 
-A focus companion for people who want to lockin.
+Productivity tools
 
 Vessel v0.1 starts as a minimal Pomodoro timer that pairs each break with an inspirational quote from the [ZenQuotes API](https://zenquotes.io/). Built with plain HTML, CSS, and vanilla JavaScript — no frameworks, no build step.
 
